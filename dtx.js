@@ -61,7 +61,7 @@ function injectShortcutKeys() {
 
 
 
-// Runs callback for each calender cell that represents a bank holiday day
+// Runs callback for each calendar cell that represents a bank holiday day
 function forEachBankHolidayCell(myBankHolidays, callback) {
 
     // Based off DTX's own cal-validator code for longevity:
@@ -75,7 +75,7 @@ function forEachBankHolidayCell(myBankHolidays, callback) {
         for (let intCnt = 1; intCnt < 32; intCnt++) {
             let obj = document.getElementById(strCalendarDayPrefix + intCnt.toString());
 
-            // Check there's a calender day input for this date
+            // Check there's a calendar day input for this date
             if (obj != null) {
                 selectedDate.setDate(intCnt); // Update date's date
                 if (isBankHoliday(selectedDate, myBankHolidays)) {
@@ -88,14 +88,14 @@ function forEachBankHolidayCell(myBankHolidays, callback) {
     }
 }
 
-// Highlights bank holiday cells in calender views
+// Highlights bank holiday cells in calendar views
 function handleShowBankHolidays(myBankHolidays) {
     forEachBankHolidayCell(myBankHolidays, (cell) => {
         cell.classList.add("bankHolidayDay");
         cell.placeholder = "Bank H";
 
         // Remove 0 so placeholder text can show
-        // Useful in calenders such as "Period Overview"
+        // Useful in calendars such as "Period Overview"
         if (cell.value === "0") cell.value = "";
     });
 }
@@ -129,7 +129,7 @@ function injectStandardUKTimeButton() {
 	let ukTimeButtonContainer = document.createElement("li");
 	ukTimeButtonContainer.appendChild(ukTimeButtonLink);
 	
-	// Add liste item to menu bars (supporting both bars by making a clone of the element)
+	// Add list item to menu bars (supporting both bars by making a clone of the element)
 	document.getElementById("jsddm_summary").insertAdjacentElement('afterbegin', ukTimeButtonContainer);
 	document.getElementById("jsddm_item").insertAdjacentElement('afterbegin', ukTimeButtonContainer.cloneNode(true));
 }
@@ -183,7 +183,7 @@ function LoadPolyfiller(items) {
 	if (items.shortcutKeys) injectShortcutKeys();
 
 
-	// Check calender is on page before injecting calender features
+	// Check calendar is on page before injecting calendar features
 	if (!!document.getElementById("calDates_tabCalendar")) {
 
 		// Inject bank holiday features

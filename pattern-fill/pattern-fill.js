@@ -40,7 +40,7 @@ function runPatternFill() {
     let inputs = [...document.querySelectorAll("#calDates_tabCalendar > tbody input")];
     inputs.forEach((input) => {
         
-        // Gets the day the input is in control of by finding its corrisponding font element's content
+        // Gets the day the input is in control of by finding its corresponding font element's content
         const inputDate = parseInt(input.parentNode.querySelector("font").innerText);
         
         // Checks if the input represents a bank holiday

@@ -51,7 +51,7 @@ function applyUpdateFixes(items) {
                     employeeNumber: savePrepEmployeeNumber(newToken, items.employeeNumber)
                 }, () => {
                     // Update version number before reloading to prevent
-                    // Fix being re-ran on reload
+                    // Fix being re-run on reload
                     updateExtensionVersion(() => {
                         location.reload(); // Reload page to apply auto-login						
                     });
@@ -68,9 +68,9 @@ function applyUpdateFixes(items) {
 // or run update fixes
 function updateLastUsedVersion(items) {
     // Update stored version number if changed
-    /* ALL UPDATE FIXES BE APPLIED ABOVE THIS POINT */
+    /* ALL UPDATE FIXES SHOULD BE APPLIED ABOVE THIS POINT */
     if (items.lastVersionUsed != getExtensionVersion()) {
-        // Update cached variable immediatly
+        // Update cached variable immediately
         items.lastVersionUsed = getExtensionVersion();
         
         updateExtensionVersion();

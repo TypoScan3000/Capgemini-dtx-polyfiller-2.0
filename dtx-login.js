@@ -4,7 +4,7 @@
 */
 
 
-// Auto-fills and logins in if form is avaliable on current page
+// Auto-fills and logs in if form is available on current page
 function autoLogin(employeeNumber) {
     let form = document.getElementById("frmLogin");
     if (form) {
@@ -30,7 +30,7 @@ function LoginPageScripts(items) {
     // reload spam)
     if (items.stopAutoLogin) return;
 
-    // Record that a login attempt will be ran
+    // Record that a login attempt will be run
     chrome.storage.sync.set({ stopAutoLogin: true }, () => {
         autoLogin(loadPrepEmployeeNumber(items.specialToken, items.employeeNumber));
     });

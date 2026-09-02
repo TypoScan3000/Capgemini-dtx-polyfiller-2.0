@@ -18,7 +18,7 @@ function save_options() {
 	var autoLogin = document.getElementById('autoLogin').checked;
 	var employeeNumber = document.getElementById('employeeNumber').value;
 	
-	var autoFillFields = document.getElementById('autoFillFields').value;
+	var autoFillFields = document.getElementById('autoFillFields').checked;
 	var autoFillTaskNumber = document.getElementById('autoFillTaskNumber').value;
 	var autoFillProjectCode = document.getElementById('autoFillProjectCode').value;
 	
